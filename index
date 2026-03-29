@@ -1,628 +1,226 @@
 <!doctype html>
-<html lang="hr" class="h-full">
- <head>
+<html lang="en">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Feminine Filter — 4-Day Workshop</title>
-  
-  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-            sans: ['Jost', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    html { height: 100%; }
-    body { height: 100%; margin: 0; }
-
-    .fade-up {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-    .fade-up.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .fade-up-delay-1 { transition-delay: 0.15s; }
-    .fade-up-delay-2 { transition-delay: 0.3s; }
-    .fade-up-delay-3 { transition-delay: 0.45s; }
-    .fade-up-delay-4 { transition-delay: 0.6s; }
-
-    .shimmer {
-      background: linear-gradient(110deg, transparent 33%, rgba(193,154,107,0.15) 50%, transparent 67%);
-      background-size: 300% 100%;
-      animation: shimmer 4s ease-in-out infinite;
-    }
-    @keyframes shimmer {
-      0% { background-position: 200% 0; }
-      100% { background-position: -200% 0; }
-    }
-
-    .testimonial-card {
-      transition: transform 0.4s ease, box-shadow 0.4s ease;
-    }
-    .testimonial-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 50px rgba(193,154,107,0.15);
-    }
-
-    .cta-btn {
-      position: relative;
-      overflow: hidden;
-      transition: all 0.4s ease;
-    }
-    .cta-btn::before {
-      content: '';
-      position: absolute;
-      top: 0; left: -100%; width: 100%; height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
-      transition: left 0.6s ease;
-    }
-    .cta-btn:hover::before {
-      left: 100%;
-    }
-    .cta-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 35px rgba(139,90,43,0.35);
-    }
-
-    .check-item {
-      transition: transform 0.3s ease;
-    }
-    .check-item:hover {
-      transform: translateX(6px);
-    }
-
-    .floating-shape {
-      position: absolute;
-      border-radius: 50%;
-      opacity: 0.06;
-      pointer-events: none;
-    }
-
-    .form-input {
-      transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    }
-    .form-input:focus {
-      border-color: #c19a6b;
-      box-shadow: 0 0 0 3px rgba(193,154,107,0.15);
-      outline: none;
-    }
-
-    @keyframes pulse-soft {
-      0%, 100% { opacity: 0.06; }
-      50% { opacity: 0.12; }
-    }
-    .pulse-soft {
-      animation: pulse-soft 6s ease-in-out infinite;
-    }
-
-    .divider-ornament {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      justify-content: center;
-    }
-    .divider-ornament::before,
-    .divider-ornament::after {
-      content: '';
-      height: 1px;
-      width: 60px;
-      background: linear-gradient(90deg, transparent, #c19a6b, transparent);
-    }
-  </style>
-  <style>body { box-sizing: border-box; }</style>
+  <title>How to Select & Attract Your Husband in 90 Days</title>
   <script src="https://cdn.tailwindcss.com"></script>
- </head>
- <body class="h-full">
-  <div id="app-wrapper" class="w-full h-full overflow-auto" style="background-color: #faf7f2;"><!-- Hero Section -->
-   <header class="relative w-full overflow-hidden" style="background: linear-gradient(170deg, #1a1209 0%, #2c1e0f 40%, #3d2914 70%, #1a1209 100%);">
-    <div class="floating-shape pulse-soft" style="width:400px;height:400px;background:#c19a6b;top:-100px;right:-100px;"></div>
-    <div class="floating-shape pulse-soft" style="width:300px;height:300px;background:#c19a6b;bottom:-80px;left:-80px;animation-delay:3s;"></div>
-    <div class="relative z-10 max-w-4xl mx-auto px-6 py-20 md:py-32 text-center">
-     <div class="fade-up">
-      <p class="font-sans text-xs md:text-sm tracking-[0.35em] uppercase mb-6" style="color: #c19a6b;">The Feminine Filter — 4-Day Workshop</p>
-     </div>
-     <h1 id="hero-title" class="fade-up fade-up-delay-1 font-serif text-3xl md:text-5xl lg:text-6xl font-semibold leading-tight mb-6" style="color: #f5efe6;">Stand Out as the One and Only Woman He Ever Wants to Be With… Forever</h1>
-     <p id="hero-subtitle" class="fade-up fade-up-delay-2 font-sans text-base md:text-lg font-light max-w-2xl mx-auto mb-4" style="color: #d4c4a8;">After just 4 days, you will stop doubting love — and start understanding it.</p>
-     <div class="fade-up fade-up-delay-2 my-8">
-      <div class="divider-ornament" style="color: #c19a6b;">
-       <svg width="16" height="16" viewbox="0 0 16 16" fill="currentColor">
-        <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
-       </svg>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .serif { font-family: 'Cormorant Garamond', serif; }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900">
+
+<!-- HERO SECTION -->
+<section class="relative py-20 px-6 text-center overflow-hidden">
+
+  <h2 class="text-sm tracking-widest uppercase mb-4">Get Married in 1 Year ↓</h2>
+
+  <div class="relative max-w-5xl mx-auto">
+
+    <!-- Background image -->
+    <img src="Select Amazing Husband.png" class="rounded-3xl shadow-2xl mx-auto"/>
+
+    <!-- Overlay text -->
+    <div class="absolute inset-0 flex items-center justify-center px-6">
+      <div class="text-white text-center max-w-2xl">
+        <h1 class="serif text-4xl md:text-6xl leading-tight mb-4">
+          How to Select & Attract An Amazing Husband in 90 Days
+        </h1>
+        <p class="uppercase tracking-wide text-sm">
+          For the woman who wants marriage as big as her dreams
+        </p>
       </div>
-     </div>
-     <div class="fade-up fade-up-delay-3 space-y-2 mb-10">
-      <p class="font-serif text-xl md:text-2xl italic" style="color: #e8dcc8;">Love is not luck.</p>
-      <p class="font-serif text-xl md:text-2xl italic" style="color: #e8dcc8;">It's strategy.</p>
-      <p class="font-sans text-sm font-light mt-3" style="color: #a89070;">And I'll show you exactly how it works.</p>
-     </div>
-     <div class="fade-up fade-up-delay-4">
-      <p class="font-sans text-sm mb-4" style="color: #c19a6b;">👉 Join the 4-Day Workshop for only <span id="hero-price" class="font-semibold">22 EUR</span></p><a href="#register" class="cta-btn inline-block font-sans text-sm md:text-base font-medium tracking-[0.2em] uppercase px-10 py-4 rounded-sm" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b); color: #faf7f2;"> <span id="cta-text-hero">JOIN NOW</span> </a>
-     </div>
     </div>
-   </header><!-- Imagine Section -->
-   <section class="w-full relative overflow-hidden">
-    <div class="max-w-4xl mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-14">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">The Transformation</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #2c1e0f;">Imagine This…</h2>
-      <p class="font-sans text-base font-light mt-3" style="color: #6b5744;">After just 4 days, you:</p>
-     </div>
-     <div class="grid md:grid-cols-2 gap-5 max-w-3xl mx-auto">
-      <div class="fade-up shimmer rounded-lg p-6 border" style="background-color: #fff; border-color: #e8dcc8;">
-       <div class="flex items-start gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center" style="background-color: #f5efe6;"><i data-lucide="x-circle" style="width:20px;height:20px;color:#c19a6b;"></i>
-        </div>
-        <div>
-         <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Stop chasing the wrong men</p>
-         <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">No more energy wasted on dead ends</p>
-        </div>
-       </div>
-      </div>
-      <div class="fade-up fade-up-delay-1 shimmer rounded-lg p-6 border" style="background-color: #fff; border-color: #e8dcc8;">
-       <div class="flex items-start gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center" style="background-color: #f5efe6;"><i data-lucide="shield" style="width:20px;height:20px;color:#c19a6b;"></i>
-        </div>
-        <div>
-         <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Feel confident in your standards</p>
-         <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">Know your worth and stand by it</p>
-        </div>
-       </div>
-      </div>
-      <div class="fade-up fade-up-delay-2 shimmer rounded-lg p-6 border" style="background-color: #fff; border-color: #e8dcc8;">
-       <div class="flex items-start gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center" style="background-color: #f5efe6;"><i data-lucide="target" style="width:20px;height:20px;color:#c19a6b;"></i>
-        </div>
-        <div>
-         <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Know exactly how to attract the right partner</p>
-         <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">A clear, proven strategy</p>
-        </div>
-       </div>
-      </div>
-      <div class="fade-up fade-up-delay-3 shimmer rounded-lg p-6 border" style="background-color: #fff; border-color: #e8dcc8;">
-       <div class="flex items-start gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center" style="background-color: #f5efe6;"><i data-lucide="heart" style="width:20px;height:20px;color:#c19a6b;"></i>
-        </div>
-        <div>
-         <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Finally believe that love is possible for you</p>
-         <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">Because it truly is</p>
-        </div>
-       </div>
-      </div>
-     </div>
-     <div class="fade-up text-center mt-12">
-      <p class="font-serif text-lg italic" style="color: #6b5744;">No more confusion. No more wasted time. No more settling.</p>
-     </div>
-    </div>
-   </section><!-- Who Is This For -->
-   <section class="w-full relative" style="background: linear-gradient(180deg, #2c1e0f, #1a1209);">
-    <div class="max-w-4xl mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-14">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">Is This You?</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #f5efe6;">Who Is This For?</h2>
-     </div>
-     <div class="fade-up max-w-2xl mx-auto space-y-4">
-      <div class="flex items-start gap-4 check-item"><span class="flex-shrink-0 mt-1" style="color:#c19a6b;">✦</span>
-       <p class="font-sans text-sm font-light" style="color: #d4c4a8;">You keep attracting the wrong type of men</p>
-      </div>
-      <div class="flex items-start gap-4 check-item"><span class="flex-shrink-0 mt-1" style="color:#c19a6b;">✦</span>
-       <p class="font-sans text-sm font-light" style="color: #d4c4a8;">You feel like you're "doing everything right" but still not getting the relationship you want</p>
-      </div>
-      <div class="flex items-start gap-4 check-item"><span class="flex-shrink-0 mt-1" style="color:#c19a6b;">✦</span>
-       <p class="font-sans text-sm font-light" style="color: #d4c4a8;">You've started to doubt if real love is even possible for you</p>
-      </div>
-      <div class="flex items-start gap-4 check-item"><span class="flex-shrink-0 mt-1" style="color:#c19a6b;">✦</span>
-       <p class="font-sans text-sm font-light" style="color: #d4c4a8;">You're tired of wasting time on bad dates or situationships</p>
-      </div>
-      <div class="flex items-start gap-4 check-item"><span class="flex-shrink-0 mt-1" style="color:#c19a6b;">✦</span>
-       <p class="font-sans text-sm font-light" style="color: #d4c4a8;">You want a high-quality, emotionally available, committed man</p>
-      </div>
-     </div>
-     <div class="fade-up text-center mt-12 rounded-lg p-8 border" style="border-color: rgba(193,154,107,0.2); background: rgba(193,154,107,0.05);">
-      <p class="font-sans text-sm font-light mb-2" style="color: #a89070;">This works for women of all ages, body types, and styles.</p>
-      <p class="font-serif text-lg italic mt-4" style="color: #e8dcc8;">If you've ever thought:</p>
-      <p class="font-serif text-xl italic mt-1" style="color: #c19a6b;">"Maybe love just isn't for me…"</p>
-      <p class="font-sans text-sm font-medium mt-3" style="color: #f5efe6;">→ This will change that.</p>
-     </div>
-    </div>
-   </section><!-- Problem Section -->
-   <section class="w-full relative overflow-hidden">
-    <div class="max-w-4xl mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-14">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">The Real Issue</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #2c1e0f;">What Problem Does This Solve?</h2>
-      <p class="font-sans text-base font-light mt-4 max-w-2xl mx-auto" style="color: #6b5744;">Most women struggle in dating not because they're not enough — but because they don't have the right strategy.</p>
-     </div>
-     <div class="fade-up grid sm:grid-cols-2 gap-5 max-w-2xl mx-auto">
-      <div class="rounded-lg p-5 border-l-2" style="background: #fff; border-color: #c19a6b;">
-       <p class="font-sans text-sm" style="color: #2c1e0f;">Attracting men who don't commit</p>
-      </div>
-      <div class="rounded-lg p-5 border-l-2" style="background: #fff; border-color: #c19a6b;">
-       <p class="font-sans text-sm" style="color: #2c1e0f;">Getting stuck in talking stages that go nowhere</p>
-      </div>
-      <div class="rounded-lg p-5 border-l-2" style="background: #fff; border-color: #c19a6b;">
-       <p class="font-sans text-sm" style="color: #2c1e0f;">Overgiving and losing yourself in relationships</p>
-      </div>
-      <div class="rounded-lg p-5 border-l-2" style="background: #fff; border-color: #c19a6b;">
-       <p class="font-sans text-sm" style="color: #2c1e0f;">Choosing based on emotions instead of clarity</p>
-      </div>
-     </div>
-     <div class="fade-up text-center mt-12">
-      <p class="font-serif text-lg italic" style="color: #6b5744;">This workshop gives you a clear filter —</p>
-      <p class="font-serif text-lg italic font-semibold" style="color: #2c1e0f;">so you stop guessing and start choosing.</p>
-     </div>
-    </div>
-   </section><!-- What You'll Learn -->
-   <section class="w-full" style="background-color: #f5efe6;">
-    <div class="max-w-4xl mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-14">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">Your Results</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #2c1e0f;">What You'll Learn</h2>
-      <p class="font-sans text-sm font-light mt-3" style="color: #6b5744;">Inside the Feminine Filter, you will learn:</p>
-     </div>
-     <div class="fade-up max-w-2xl mx-auto space-y-5">
-      <div class="flex items-start gap-4 check-item p-4 rounded-lg" style="background: #fff;"><span class="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center mt-0.5" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b);"> <i data-lucide="check" style="width:14px;height:14px;color:#fff;"></i> </span>
-       <p class="font-sans text-sm" style="color: #2c1e0f;">How to find your ideal man without losing yourself</p>
-      </div>
-      <div class="flex items-start gap-4 check-item p-4 rounded-lg" style="background: #fff;"><span class="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center mt-0.5" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b);"> <i data-lucide="check" style="width:14px;height:14px;color:#fff;"></i> </span>
-       <p class="font-sans text-sm" style="color: #2c1e0f;">How to stop wasting years dating below your level</p>
-      </div>
-      <div class="flex items-start gap-4 check-item p-4 rounded-lg" style="background: #fff;"><span class="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center mt-0.5" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b);"> <i data-lucide="check" style="width:14px;height:14px;color:#fff;"></i> </span>
-       <p class="font-sans text-sm" style="color: #2c1e0f;">How to filter men (on Tinder and in real life) without wasting time</p>
-      </div>
-      <div class="flex items-start gap-4 check-item p-4 rounded-lg" style="background: #fff;"><span class="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center mt-0.5" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b);"> <i data-lucide="check" style="width:14px;height:14px;color:#fff;"></i> </span>
-       <p class="font-sans text-sm" style="color: #2c1e0f;">How to make men pursue you — instead of chasing them</p>
-      </div>
-      <div class="flex items-start gap-4 check-item p-4 rounded-lg" style="background: #fff;"><span class="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center mt-0.5" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b);"> <i data-lucide="check" style="width:14px;height:14px;color:#fff;"></i> </span>
-       <p class="font-sans text-sm" style="color: #2c1e0f;">How to build attraction while keeping your standards</p>
-      </div>
-     </div>
-     <div class="fade-up text-center mt-12 p-6 rounded-lg border" style="border-color: #c19a6b; background: linear-gradient(135deg, rgba(193,154,107,0.08), rgba(139,90,43,0.08));">
-      <p class="font-sans text-sm font-medium" style="color: #8b5a2b;">👉 Result:</p>
-      <p class="font-serif text-xl md:text-2xl font-semibold mt-1" style="color: #2c1e0f;">You become the woman men don't want to lose.</p>
-     </div>
-    </div>
-   </section><!-- What's Included -->
-   <section class="w-full">
-    <div class="max-w-4xl mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-14">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">Everything You Get</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #2c1e0f;">What's Included</h2>
-     </div>
-     <div class="fade-up grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-3xl mx-auto">
-      <div class="text-center p-6 rounded-lg border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #f5efe6;"><i data-lucide="video" style="width:22px;height:22px;color:#c19a6b;"></i>
-       </div>
-       <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">4-day live workshop</p>
-       <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">Or recordings if you can't attend live</p>
-      </div>
-      <div class="text-center p-6 rounded-lg border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #f5efe6;"><i data-lucide="filter" style="width:22px;height:22px;color:#c19a6b;"></i>
-       </div>
-       <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Feminine Filter framework</p>
-       <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">Step-by-step system</p>
-      </div>
-      <div class="text-center p-6 rounded-lg border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #f5efe6;"><i data-lucide="message-circle" style="width:22px;height:22px;color:#c19a6b;"></i>
-       </div>
-       <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Real-life scenarios</p>
-       <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">Practical examples</p>
-      </div>
-      <div class="text-center p-6 rounded-lg border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #f5efe6;"><i data-lucide="compass" style="width:22px;height:22px;color:#c19a6b;"></i>
-       </div>
-       <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Clear dating strategy</p>
-       <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">Apply it immediately</p>
-      </div>
-      <div class="text-center p-6 rounded-lg border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #f5efe6;"><i data-lucide="infinity" style="width:22px;height:22px;color:#c19a6b;"></i>
-       </div>
-       <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">Lifetime access</p>
-       <p class="font-sans text-xs font-light mt-1" style="color: #8b7355;">Revisit anytime you need</p>
-      </div>
-     </div>
-     <div class="fade-up text-center mt-12">
-      <p class="font-sans text-base mb-5" style="color: #6b5744;">👉 All for only <span class="font-semibold" style="color: #8b5a2b;">22 EUR</span></p><a href="#register" class="cta-btn inline-block font-sans text-sm font-medium tracking-[0.2em] uppercase px-10 py-4 rounded-sm" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b); color: #faf7f2;"> SAVE YOUR SPOT NOW </a>
-     </div>
-    </div>
-   </section><!-- About Section -->
-   <section class="w-full" style="background: linear-gradient(180deg, #2c1e0f, #1a1209);">
-    <div class="max-w-4xl mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-10">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">Your Guide</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #f5efe6;">About Me</h2>
-     </div>
-     <div class="fade-up max-w-2xl mx-auto text-center"><!-- Avatar initial -->
-      <div class="w-24 h-24 rounded-full mx-auto mb-6 flex items-center justify-center" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b);"><span id="about-avatar" class="font-serif text-3xl font-semibold" style="color: #faf7f2;">M</span>
-      </div>
-      <p class="font-sans text-base font-light mb-6" style="color: #d4c4a8;">I'm <span id="about-name" class="font-medium" style="color: #f5efe6;">Marija</span> — <span id="about-intro">and I help women stop settling and start attracting the kind of love they truly want.</span></p>
-      <p class="font-sans text-sm font-light mb-6" style="color: #a89070;">Through my work, I've helped women:</p>
-      <div class="grid sm:grid-cols-2 gap-4 max-w-md mx-auto text-left">
-       <div class="flex items-center gap-3"><span style="color: #c19a6b;">💍</span>
-        <p class="font-sans text-sm" style="color: #d4c4a8;">Get engaged</p>
-       </div>
-       <div class="flex items-center gap-3"><span style="color: #c19a6b;">💕</span>
-        <p class="font-sans text-sm" style="color: #d4c4a8;">Build fulfilling relationships</p>
-       </div>
-       <div class="flex items-center gap-3"><span style="color: #c19a6b;">✨</span>
-        <p class="font-sans text-sm" style="color: #d4c4a8;">Transform their marriages</p>
-       </div>
-       <div class="flex items-center gap-3"><span style="color: #c19a6b;">🛡️</span>
-        <p class="font-sans text-sm" style="color: #d4c4a8;">Feel chosen and secure</p>
-       </div>
-      </div>
-      <p class="font-sans text-sm font-light mt-8" style="color: #a89070;">My approach is simple, practical, and based on real results — not guesswork.</p>
-     </div>
-    </div>
-   </section><!-- Testimonials -->
-   <section class="w-full">
-    <div class="max-w-4xl mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-14">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">Success Stories</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #2c1e0f;">Real Results from Women Like You</h2>
-     </div>
-     <div class="grid md:grid-cols-3 gap-6">
-      <div class="fade-up testimonial-card rounded-lg p-6 border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="text-2xl mb-4">
-        💬
-       </div>
-       <p class="font-sans text-sm font-light italic mb-4" style="color: #6b5744;">"Marija, I got a ring today! He told me how happy he feels with me and asked me to spend the rest of his life with him."</p>
-       <div class="border-t pt-3" style="border-color: #e8dcc8;">
-        <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">— Hana P.</p>
-       </div>
-      </div>
-      <div class="fade-up fade-up-delay-1 testimonial-card rounded-lg p-6 border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="text-2xl mb-4">
-        💬
-       </div>
-       <p class="font-sans text-sm font-light italic mb-4" style="color: #6b5744;">"I met an amazing, successful, generous man quickly using this framework. I feel safe, cherished, and deeply connected."</p>
-       <div class="border-t pt-3" style="border-color: #e8dcc8;">
-        <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">— Ljerka P.</p>
-       </div>
-      </div>
-      <div class="fade-up fade-up-delay-2 testimonial-card rounded-lg p-6 border" style="background: #fff; border-color: #e8dcc8;">
-       <div class="text-2xl mb-4">
-        💬
-       </div>
-       <p class="font-sans text-sm font-light italic mb-4" style="color: #6b5744;">"After 18 years of marriage full of tears, I finally have love, peace, and understanding. He even recreated our wedding just to make me happy."</p>
-       <div class="border-t pt-3" style="border-color: #e8dcc8;">
-        <p class="font-sans text-sm font-medium" style="color: #2c1e0f;">— Adri S.</p>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section><!-- Final CTA -->
-   <section class="w-full" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b);">
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24 text-center">
-     <div class="fade-up">
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold mb-4" style="color: #faf7f2;">Ready to Change Your Love Story?</h2>
-      <div class="space-y-1 mb-8">
-       <p class="font-sans text-base font-light" style="color: #f5efe6;">You don't need more time.</p>
-       <p class="font-sans text-base font-medium" style="color: #faf7f2;">You need the right strategy.</p>
-      </div>
-      <p class="font-sans text-sm mb-6" style="color: #f5efe6;">👉 Join now for only <span class="font-semibold">22 EUR</span> and start seeing results in just 4 days.</p><a href="#register" class="inline-block font-sans text-sm font-medium tracking-[0.2em] uppercase px-10 py-4 rounded-sm transition-all duration-300 hover:translate-y-[-2px]" style="background: #1a1209; color: #f5efe6; box-shadow: 0 8px 25px rgba(0,0,0,0.3);"> JOIN THE WORKSHOP </a>
-     </div>
-    </div>
-   </section><!-- Registration Form -->
-   <section id="register" class="w-full" style="background: linear-gradient(180deg, #1a1209, #2c1e0f);">
-    <div class="max-w-lg mx-auto px-6 py-20 md:py-28">
-     <div class="fade-up text-center mb-10">
-      <p class="font-sans text-xs tracking-[0.3em] uppercase mb-4" style="color: #c19a6b;">Almost There</p>
-      <h2 class="font-serif text-3xl md:text-4xl font-semibold" style="color: #f5efe6;">Secure Your Spot</h2>
-      <p class="font-sans text-sm font-light mt-3" style="color: #a89070;">Enter your details below:</p>
-     </div>
-     <form id="register-form" class="fade-up space-y-4">
-      <div><label for="first-name" class="block font-sans text-xs font-medium mb-1.5" style="color: #c19a6b;">First Name</label> <input type="text" id="first-name" name="first-name" required class="form-input w-full rounded-sm px-4 py-3 font-sans text-sm" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(193,154,107,0.3); color: #f5efe6;" placeholder="Your first name">
-      </div>
-      <div><label for="last-name" class="block font-sans text-xs font-medium mb-1.5" style="color: #c19a6b;">Last Name</label> <input type="text" id="last-name" name="last-name" required class="form-input w-full rounded-sm px-4 py-3 font-sans text-sm" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(193,154,107,0.3); color: #f5efe6;" placeholder="Your last name">
-      </div>
-      <div><label for="email" class="block font-sans text-xs font-medium mb-1.5" style="color: #c19a6b;">Email Address</label> <input type="email" id="email" name="email" required class="form-input w-full rounded-sm px-4 py-3 font-sans text-sm" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(193,154,107,0.3); color: #f5efe6;" placeholder="your@email.com">
-      </div>
-      <div><label for="confirm-email" class="block font-sans text-xs font-medium mb-1.5" style="color: #c19a6b;">Confirm Email</label> <input type="email" id="confirm-email" name="confirm-email" required class="form-input w-full rounded-sm px-4 py-3 font-sans text-sm" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(193,154,107,0.3); color: #f5efe6;" placeholder="Confirm your email">
-      </div>
-      <div><label for="phone" class="block font-sans text-xs font-medium mb-1.5" style="color: #c19a6b;">Phone Number</label> <input type="tel" id="phone" name="phone" class="form-input w-full rounded-sm px-4 py-3 font-sans text-sm" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(193,154,107,0.3); color: #f5efe6;" placeholder="+385 ...">
-      </div>
-      <div class="flex items-start gap-3 pt-2"><input type="checkbox" id="terms" name="terms" required class="mt-1 accent-[#c19a6b]" style="width:16px;height:16px;"> <label for="terms" class="font-sans text-xs font-light cursor-pointer" style="color: #a89070;">I agree to the terms and conditions</label>
-      </div>
-      <div id="form-message" class="hidden text-center p-3 rounded-sm font-sans text-sm"></div><button type="submit" id="submit-btn" class="cta-btn w-full font-sans text-sm font-medium tracking-[0.2em] uppercase py-4 rounded-sm mt-4" style="background: linear-gradient(135deg, #c19a6b, #8b5a2b); color: #faf7f2;"> GET INSTANT ACCESS </button>
-     </form>
-    </div>
-   </section><!-- Footer -->
-   <footer class="w-full py-8" style="background-color: #0f0b05;">
-    <div class="text-center">
-     <p class="font-sans text-xs" style="color: #6b5744;">© 2025 The Feminine Filter. All rights reserved.</p>
-    </div>
-   </footer>
+
   </div>
-  <script>
-    // Default config
-    const defaultConfig = {
-      background_color: '#faf7f2',
-      surface_color: '#ffffff',
-      text_color: '#2c1e0f',
-      primary_action_color: '#c19a6b',
-      secondary_action_color: '#8b5a2b',
-      font_family: 'Cormorant Garamond',
-      font_size: 14,
-      hero_title: 'Stand Out as the One and Only Woman He Ever Wants to Be With… Forever',
-      hero_subtitle: 'After just 4 days, you will stop doubting love — and start understanding it.',
-      workshop_price: '22 EUR',
-      cta_button_text: 'JOIN NOW',
-      about_name: 'Marija',
-      about_intro: 'and I help women stop settling and start attracting the kind of love they truly want.'
-    };
 
-    // Scroll reveal observer
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  <!-- CTA -->
+  <div class="mt-10">
+    <button class="bg-orange-500 text-white px-8 py-4 rounded-full text-lg font-medium hover:scale-105 transition">
+      Get Instant Access — $33
+    </button>
+  </div>
 
-    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</section>
 
-    // Form handling
-    document.getElementById('register-form').addEventListener('submit', function(e) {
-      e.preventDefault();
+<!-- RESULT SECTION -->
+<section class="py-20 px-6 max-w-4xl mx-auto text-center">
+  <h2 class="serif text-4xl mb-6">
+    Turn your dating life into a clear path to marriage
+  </h2>
 
-      const email = document.getElementById('email').value;
-      const confirmEmail = document.getElementById('confirm-email').value;
-      const msgEl = document.getElementById('form-message');
+  <p class="text-lg text-gray-700">
+    You don’t need more dates. You need the right man to finally choose you.
+  </p>
+</section>
 
-      if (email !== confirmEmail) {
-        msgEl.className = 'text-center p-3 rounded-sm font-sans text-sm';
-        msgEl.style.background = 'rgba(220,50,50,0.15)';
-        msgEl.style.color = '#ff6b6b';
-        msgEl.textContent = 'Email addresses do not match. Please check and try again.';
-        return;
-      }
+<!-- PAIN + TRUTH -->
+<section class="py-20 px-6 max-w-4xl mx-auto">
 
-      const btn = document.getElementById('submit-btn');
-      btn.textContent = 'PROCESSING...';
-      btn.disabled = true;
-      btn.style.opacity = '0.7';
+  <p class="mb-6 text-lg">
+    You are scrolling on dating apps for months…
+    talking to men who go nowhere…
+    getting ghosted after promising conversations…
+    meeting men that make you wonder what planet they came from.
+  </p>
 
-      setTimeout(() => {
-        msgEl.className = 'text-center p-3 rounded-sm font-sans text-sm';
-        msgEl.style.background = 'rgba(193,154,107,0.15)';
-        msgEl.style.color = '#c19a6b';
-        msgEl.textContent = '✨ Welcome! You\'re in. Check your email for details.';
-        btn.textContent = 'YOU\'RE IN!';
-        btn.style.opacity = '1';
+  <p class="mb-6 text-lg">
+    And all you want is your husband — so you can finally get on with your life.
+  </p>
 
-        // Demo - reset after a moment
-        setTimeout(() => {
-          btn.textContent = 'GET INSTANT ACCESS';
-          btn.disabled = false;
-          btn.style.opacity = '1';
-        }, 4000);
-      }, 1500);
-    });
+  <p class="mb-6 text-lg font-medium">
+    The reason this is happening is simple:
+  </p>
 
-    // Element SDK
-    function applyConfig(config) {
-      const bg = config.background_color || defaultConfig.background_color;
-      const surface = config.surface_color || defaultConfig.surface_color;
-      const text = config.text_color || defaultConfig.text_color;
-      const primary = config.primary_action_color || defaultConfig.primary_action_color;
-      const secondary = config.secondary_action_color || defaultConfig.secondary_action_color;
-      const font = config.font_family || defaultConfig.font_family;
-      const baseSize = config.font_size || defaultConfig.font_size;
+  <p class="text-lg">
+    You are not positioned for marriage-minded men.
+  </p>
 
-      // Background sections
-      const wrapper = document.getElementById('app-wrapper');
-      wrapper.style.backgroundColor = bg;
+</section>
 
-      // Hero title + subtitle
-      const heroTitle = document.getElementById('hero-title');
-      if (heroTitle) heroTitle.textContent = config.hero_title || defaultConfig.hero_title;
-      const heroSub = document.getElementById('hero-subtitle');
-      if (heroSub) heroSub.textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+<!-- OUTCOMES -->
+<section class="bg-gray-50 py-20 px-6">
+  <div class="max-w-4xl mx-auto">
 
-      // Price
-      const priceEl = document.getElementById('hero-price');
-      if (priceEl) priceEl.textContent = config.workshop_price || defaultConfig.workshop_price;
+    <h3 class="serif text-3xl mb-10 text-center">
+      This changes everything:
+    </h3>
 
-      // CTA text
-      const ctaHero = document.getElementById('cta-text-hero');
-      if (ctaHero) ctaHero.textContent = config.cta_button_text || defaultConfig.cta_button_text;
+    <ul class="space-y-6 text-lg">
+      <li>✓ Stop wasting months on men who never had marriage in mind</li>
+      <li>✓ Start recognizing husband material within the first few interactions</li>
+      <li>✓ Eliminate draining, confusing men instantly</li>
+      <li>✓ Finally feel calm, desired, and in control of your love life</li>
+    </ul>
 
-      // About
-      const aboutName = document.getElementById('about-name');
-      if (aboutName) aboutName.textContent = config.about_name || defaultConfig.about_name;
-      const aboutIntro = document.getElementById('about-intro');
-      if (aboutIntro) aboutIntro.textContent = config.about_intro || defaultConfig.about_intro;
-      const aboutAvatar = document.getElementById('about-avatar');
-      if (aboutAvatar) {
-        const name = config.about_name || defaultConfig.about_name;
-        aboutAvatar.textContent = name.charAt(0).toUpperCase();
-      }
+  </div>
+</section>
 
-      // Font
-      const fontStack = `${font}, Georgia, serif`;
-      document.querySelectorAll('.font-serif').forEach(el => {
-        el.style.fontFamily = fontStack;
-      });
+<!-- AUTHORITY SHIFT -->
+<section class="py-20 px-6 max-w-4xl mx-auto">
 
-      // Font size scaling
-      document.querySelectorAll('h1').forEach(el => el.style.fontSize = '');
-      document.querySelectorAll('h2').forEach(el => el.style.fontSize = '');
+  <h3 class="serif text-3xl mb-6">
+    They told you marriage-minded men don’t exist
+  </h3>
 
-      // Apply colors to surface cards
-      document.querySelectorAll('.shimmer, .testimonial-card, .check-item[style*="background: #fff"]').forEach(el => {
-        if (el.style.backgroundColor === 'rgb(255, 255, 255)' || el.style.background === '#fff' || el.style.background.includes('rgb(255, 255, 255)')) {
-          el.style.backgroundColor = surface;
-        }
-      });
-    }
+  <p class="mb-4">
+    That’s not true.
+  </p>
 
-    if (window.elementSdk) {
-      window.elementSdk.init({
-        defaultConfig,
-        onConfigChange: async (config) => {
-          applyConfig(config);
-        },
-        mapToCapabilities: (config) => ({
-          recolorables: [
-            {
-              get: () => config.background_color || defaultConfig.background_color,
-              set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); }
-            },
-            {
-              get: () => config.surface_color || defaultConfig.surface_color,
-              set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); }
-            },
-            {
-              get: () => config.text_color || defaultConfig.text_color,
-              set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); }
-            },
-            {
-              get: () => config.primary_action_color || defaultConfig.primary_action_color,
-              set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); }
-            },
-            {
-              get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
-              set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); }
-            }
-          ],
-          borderables: [],
-          fontEditable: {
-            get: () => config.font_family || defaultConfig.font_family,
-            set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); }
-          },
-          fontSizeable: {
-            get: () => config.font_size || defaultConfig.font_size,
-            set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); }
-          }
-        }),
-        mapToEditPanelValues: (config) => new Map([
-          ['hero_title', config.hero_title || defaultConfig.hero_title],
-          ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
-          ['workshop_price', config.workshop_price || defaultConfig.workshop_price],
-          ['cta_button_text', config.cta_button_text || defaultConfig.cta_button_text],
-          ['about_name', config.about_name || defaultConfig.about_name],
-          ['about_intro', config.about_intro || defaultConfig.about_intro]
-        ])
-      });
-    }
+  <p class="mb-4">
+    They exist — but they are rare.
+  </p>
 
-    // Init Lucide icons
-    lucide.createIcons();
-  </script>
- </body>
+  <p class="mb-4">
+    And rare men respond only to a very specific kind of woman.
+  </p>
+
+  <p class="font-medium">
+    This is what you will learn here.
+  </p>
+
+</section>
+
+<!-- STORY -->
+<section class="bg-gray-50 py-20 px-6 max-w-4xl mx-auto">
+
+  <h3 class="serif text-3xl mb-6">
+    I was doing everything right… and still getting nowhere
+  </h3>
+
+  <p class="mb-4">
+    I went on dates. I stayed open. I gave chances.
+  </p>
+
+  <p class="mb-4">
+    And still… men disappeared, stayed inconsistent, or never chose me.
+  </p>
+
+  <p class="mb-4 font-medium">
+    Then I realized:
+  </p>
+
+  <p class="mb-4">
+    It’s not about finding the right man.
+  </p>
+
+  <p class="mb-4">
+    It’s about becoming the woman only the right man responds to.
+  </p>
+
+</section>
+
+<!-- STACK -->
+<section class="py-20 px-6 max-w-5xl mx-auto">
+
+  <h3 class="serif text-3xl mb-10 text-center">
+    What You Get
+  </h3>
+
+  <div class="grid md:grid-cols-2 gap-8 text-lg">
+
+    <div>
+      <h4 class="font-semibold mb-2">Husband Selection Framework</h4>
+      <p>Know exactly who is husband material and who is not — instantly.</p>
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-2">Belief Reset Around Marriage</h4>
+      <p>Remove fear so you can actually attract what you say you want.</p>
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-2">Magnetic Positioning</h4>
+      <p>Your profile, energy, and presence aligned only to marriage-minded men.</p>
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-2">Elimination System</h4>
+      <p>Filter wrong men fast and protect your time, energy, and peace.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRICE -->
+<section class="bg-orange-500 text-white py-20 text-center px-6">
+
+  <h3 class="serif text-4xl mb-4">
+    Only $33–$44
+  </h3>
+
+  <p class="mb-8">
+    Love is not luck. It is skill.
+  </p>
+
+  <button class="bg-white text-black px-8 py-4 rounded-full text-lg font-medium hover:scale-105 transition">
+    Get Instant Access
+  </button>
+
+</section>
+
+<!-- FINAL CTA -->
+<section class="py-20 px-6 max-w-3xl mx-auto text-center">
+
+  <h3 class="serif text-3xl mb-6">
+    If you are tired of wasting time on men who go nowhere…
+  </h3>
+
+  <p class="mb-6 text-lg">
+    You deserve a man who chooses you fully.
+  </p>
+
+  <button class="bg-black text-white px-8 py-4 rounded-full text-lg font-medium hover:scale-105 transition">
+    Join Now
+  </button>
+
+</section>
+
+</body>
 </html>
-
